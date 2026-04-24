@@ -121,13 +121,14 @@ export default function HomePage() {
             </div>
           ) : videos.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {videos.map((video, index) => (
+              {videos.map((video: YouTubeVideo, index: number) => (
                 <VideoCard 
                   key={video.id} 
                   videoId={video.id}
                   title={video.title}
                   thumbnail={video.thumbnail}
-                  views={video.viewCount}
+                  views={video.views}
+                  likes={video.likes}
                   publishedAt={video.publishedAt}
                   duration={video.duration}
                   delay={index * 0.1} 
