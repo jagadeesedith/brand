@@ -1,0 +1,16 @@
+# Query: GameCreator
+
+6 results - 4 files
+
+app/about/page.tsx:
+  47:               Hey, I&apos;m <span className="text-primary">SK SHINCHAN ARMY</span>
+
+app/contact/page.tsx:
+  11:   { icon: Mail, label: "Email", value: "contact@SK SHINCHAN ARMY.com", href: "mailto:contact@SK SHINCHAN ARMY.com" },
+
+components/footer.tsx:
+  29:               <span className="font-bold text-xl">SK SHINCHAN ARMYr</span>
+  85:           <p>&copy; {new Date().getFullYear()} SK SHINCHAN ARMY. All rights reserved.</p>
+
+components/navbar.tsx:
+  53:             SK SHINCHAN ARMY
